@@ -1,0 +1,92 @@
+body{
+    background: url('public/images/bg.png');
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    padding-top: 20px;
+}
+
+.nav-link{
+    color: #333;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-item.active .nav-link{
+    color: #d97732;
+}
+
+.nav-item.active .nav-link{
+    border-bottom: 2px solid #d97732;
+}
+
+.logo-box{
+    height: 100%;
+}
+
+.content-box{
+    background: #fff;
+    border: 1px solid #e5e5e5;
+}
+
+.content-box h4{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.content-box p{
+    color: #888;
+    font-size: 14px;
+    line-height: 28px;
+}
+
+.img-frame{
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.custom-title{
+    color: #d97732;
+    font-size: 28px;
+    margin-top: 15px;
+}
+
+.food-text{
+    color: #888;
+    line-height: 28px;
+    font-size: 14px;
+}
+
+footer{
+    color: #999;
+    font-size: 13px;
+}
+
+@media(max-width:991px){
+
+    .navbar-nav{
+        background: white;
+        margin-top: 10px;
+        border: 1px solid #ddd;
+    }
+
+    .nav-link{
+        padding: 12px !important;
+    }
+
+    .nav-item.active .nav-link{
+        border-bottom: none;
+        background: #f7f7f7;
+    }
+
+    .logo-box{
+        margin-bottom: 30px;
+    }
+
+    .content-box{
+        text-align: center;
+    }
+}
